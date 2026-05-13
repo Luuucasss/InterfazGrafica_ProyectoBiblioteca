@@ -35,4 +35,4 @@ GestorBiblioteca/
 
 ## Uso de IA / herramientas externas
 
-Se utilizó inteligencia artificial como apoyo para entender conceptos de herencia y polimorfismo. Todo el código fue revisado y comprendido por los integrantes del grupo.
+Se utilizó inteligencia artificial como apoyo para entender conceptos de herencia y polimorfismo. Todo el código fue revisado y comprendido.
